@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Smart_5"
+
+generations:
+  - name: "First Generation"
+    start_year: 2025
+    end_year: 2026
+    description: "A battery-electric mid-size SUV on Geely's SEA platform, built by the Mercedes-Benz and Geely smart joint venture."
